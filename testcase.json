@@ -1,0 +1,20 @@
+{
+    "Problem Statement": "Proactive",
+    "products": [
+        "Red Hat OpenShift API Management",
+        "Red Hat OpenShift Service on AWS",
+        "Red Hat OpenShift Service on AWS Hosted Control Planes",
+        "OpenShift Dedicated",
+        "OpenShift Online",
+        "Azure Red Hat OpenShift",
+        "Red Hat Managed Integration",
+        "Red Hat OpenShift Data Science",
+        "Red hat OpenShift Streams For Managed Kafka" 
+    ],
+    "sbrs": [
+      "Shift Hosted",
+      "Shift Install Upgrade"
+    ]
+
+    
+  }

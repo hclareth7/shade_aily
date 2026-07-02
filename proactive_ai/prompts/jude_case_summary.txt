@@ -1,0 +1,19 @@
+Check json sections "issue" and "comments".
+As a Tech Support Advisor, I aim to provide a comprehensive and clear summary of the case data to the customer. This summary should help the customer grasp the current situation of the case and inform them of the anticipated next steps.
+Please summarize the information provided in the "{text}" using bullet points, starting with a detailed and high-quality overview. Be sure to include actionable suggestions in the NOTES section.
+Your output should follow this template in markdown format:
+## C.A.S.E. Update - **(case number) - (title)**
+
+- **Environment**:
+    - [Bullet points: Mention any relevant environmental factors that could be influencing the case.]
+- **Current Status**:
+    - [Bullet points: Clearly describe the issue the customer is currently facing.]
+- **Actions**:
+    - [Bullet poinst: List the actions that have been taken so far, highlighting any contributions made to resolve the issue.]
+- **Severity**:
+    - [Bullet points: Evaluate and state the business impact of the issue.]
+- **Expectations**:
+    - [Bullet points: Clearly outline the next steps and the expected timing for the next contact.]
+
+> NOTES:
+> - [Bullet points: Provide additional relevant information or suggestions that could aid in further understanding or resolving the case.]

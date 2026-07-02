@@ -1,0 +1,8 @@
+Extract the startDatetime(%Y-%m-%dT%H:%M:%S), endDatetime(%Y-%m-%dT%H:%M:%S), and timezone from the following support case description:
+
+Description: {description}
+
+{format_instructions}
+startDatetime: <startDatetime> 
+endDatetime: <endDatetime>
+timezone: <timezone>
